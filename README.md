@@ -1,188 +1,93 @@
+<div align="center">
 
+<img src="./assets/generated/terminal.svg" width="100%" alt="Miguel Angelo Freitas, Computer Science student, systems engineer and product builder">
 
-<p align="center">
-  <a href="https://github.com/NECC" target="_blank">
-    <img src="https://pbs.twimg.com/profile_banners/1727419847565254656/1720393879/1500x500" alt="Banner - MrNameless - NFTS">
-  </a>
-</p>
+</div>
 
-<p align="center">
-  <a href="https://github.com/MrNameless10">
-    <img align="right" alt="Miguel's Picture" height="150" style="border-radius:50px;" src="https://pbs.twimg.com/profile_images/1804069549110648833/NB4RFvXR_400x400.jpg">
-  </a>
-</p>
+## `cat current-work.md`
 
-# Miguel Ângelo Freitas
-Welcome to my GitHub! 👋😊 I'm Miguel, a Research and Development Engineer at DTx, focused on digital and cyber-physical systems in the aeronautical sector. I blend a strong background in Computer Science with a passion for technological innovation, community engagement, music, and the burgeoning field of Web3 and cryptocurrencies.
+I am a Computer Science student at the University of Minho building products across systems, hardware, Android and developer tooling.
 
-<!--
-Hi! 👋😊 I'm Miguel Ângelo and I'm a student at University of Minho, where I'm getting a degree in Computer Science 👨‍💻.
+At **Play Solana**, I helped build the [PSG1 handheld console](https://www.playsolana.com/products) from the ground up as part of an in-house team. My work covered Android platform software, device integration, console experiences and internal tools. Building the console meant connecting hardware, operating-system layers, security, gaming, identity and Solana as one product.
 
-## About me 👀
+Through [AIO Studio](https://github.com/aio-studio), I turn real business problems into working software. That work spans product discovery, architecture, user experience, full-stack implementation, integrations and delivery.
 
-I was born and raised in  🇵🇹, a small village , where I currently live. I study in Braga @ Uminho.
--->
-<!--
-## ![NECC logo](https://cdn.discordapp.com/avatars/782294405704581160/1cbe60e471f3c9cc4979479ca2ae5e24.png?size=32) I'm director of development department [@NECC](https://github.com/NECC) @ Uminho 
+<a href="https://www.playsolana.com/products">
+  <img src="./assets/psg1-turntable.gif" width="100%" alt="PSG1 · built on Solana">
+</a>
 
-Núcleo de Estudantes de Ciências da Computação [@NECC](https://github.com/NECC) is a group of students , volunteers, created in 2001 (formerly known as GEMCC) with the aim of helping and representing all undergraduate Computer Science students, from the first year to contact with the market of work. I decided to join [NECC] to help them and improve my self skills, like learning code, learning what type of code do you use in real life, trying to know what do you need to be a good Computer Science worker 🤖. Our community [HERE](http://bit.ly/LccDiscord).
+## `ls selected-work/`
 
-## ![CoderDojo logo](https://cdn.discordapp.com/avatars/764270424447778906/d859ccb4cba6347be4d62456f73a0ab7.webp?size=32) Mentor [@CoderDojo](https://github.com/coderdojobraga) 
+<img src="./assets/generated/projects.svg" width="100%" alt="Selected projects by Miguel Angelo Freitas">
 
-I am also part of the team at CoderDojo at Braga as Mentor, an open, non-profit, free movement which aims to teach programming to children and teenagers from 7 to 17. [CoderDojo-Projects by me for kids](https://github.com/MrNameless10/CoderDojo-Projects)
+<details>
+<summary><strong>Open projects and products</strong></summary>
 
-## ![IASC logo](https://cdn.icon-icons.com/icons2/2699/PNG/32/nasa_logo_icon_170926.png) Citizen Scientist [(IASC)](http://iasc.cosmosearch.org/)
+<br>
 
-I was privileged to participate in “The International Astronomical Search Collaboration” [(IASC)](http://iasc.cosmosearch.org/), a Science program that, in collaboration with NASA, Pan-STARRS, Observatory and Catalina Sky Survey Observatory, shares highly classified astronomical information for scientists around the world . Following the IASC I discovered new Main Belt asteroids and observed important objects close to Earth.
+- [PSG1](https://www.playsolana.com/products), an in-house handheld console across hardware, Android, gaming and Solana.
+- [PAWOS](https://dogschoolbraga.vercel.app), operations software for dog schools.
+- [NauTritiva](https://nautritiva.vercel.app), nutrition and grocery intelligence.
+- [AIO Coach](https://aiocoach.vercel.app), software for coaching workflows and progress management.
+- [PrivateMic](https://github.com/MrNameless10/NoMic), a private offline microphone controller for macOS.
+- [Restaurante Oliveiras](https://restauranteoliveiras.pt), a digital hospitality product.
+- [NECChange](https://github.com/NECC/NECChange), activities and class-shift coordination for students.
+- [Publed](https://github.com/publed/publed-mvp), product research around accessible scientific publishing.
+- [Parzival](https://github.com/joinum/parzival), the platform behind JOIN's computing job fair.
+- [Play Solana Unity SDK](https://github.com/playsolana/PlaySolana.Unity-SDK), PSG1 input integration and simulation for Unity developers.
 
-## ![Music Logo](https://cdn.icon-icons.com/icons2/422/PNG/32/drummer1_41864.png) Drummer
+</details>
 
-I'm a drummer in the band ["GASPEA"](https://linktr.ee/gaspea "GASPEA linktree"), a band selected as a resident band in the Escola do Rock program in Paredes de Coura, an initiative that invests in music production and creation, where we had the opportunity to produce and record our first single. In addition to what was my first band, I was a member of “The Scoundrels (Next door)” and part of ["Divine Roguery"](https://www.instagram.com/divineroguery/?hl=pt).
+## `stack --by-layer`
 
-## Founder and volunteer [Em Busca de Sorrisos](https://www.facebook.com/embuscadesorrisosesct/)
+**Languages**  
+`TypeScript` `Python` `Swift` `C` `C++` `Kotlin` `Java` `C#` `Elixir` `Rust`
 
-Also during Secondary School, in collaboration with the Philosophy teacher, I founded a project “Em Busca de Sorrisos”, in order to bring happiness to our grandparents' generation, so that they don't feel alone, and demonstrate recognition for everything what they did and do for the youngest.
+**Product**  
+`Next.js` `React` `Node.js` `REST APIs` `PostgreSQL` `Prisma`
 
+**Platform**  
+`Android` `macOS` `Unity` `Linux` `Docker` `GitHub Actions`
 
+## `cat communities.txt`
 
+- [NECC](https://github.com/NECC): former Director of the Development Department at UMinho's Computer Science students' association.
+- [JOIN](https://github.com/joinum): engineering for an annual job fair connecting computing students and industry.
+- [CoderDojo Braga](https://github.com/coderdojobraga): volunteer mentor teaching programming to children and teenagers.
+- [DTx](https://dtxcolab.pt/): R&D experience in digital and cyber-physical systems for the aeronautical sector.
 
-<!--
-**MrNameless10/MrNameless10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<details>
+<summary><strong>Academic archive · BSc in Computer Science, University of Minho</strong></summary>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+These repositories document the foundations of my Computer Science path, including exercises, individual work and collaborative projects.
 
-## 🖥️ Current Role
+| Course or area | Repository | Main technologies |
+| --- | --- | --- |
+| Functional Programming | [Programacao-Funcional](https://github.com/MrNameless10/Programacao-Funcional) | ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white) |
+| Imperative Programming | [PI](https://github.com/MrNameless10/PI) | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) |
+| Algorithms I | [LA1-PL2-G07](https://github.com/MrNameless10/LA1-PL2-G07) | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) |
+| Communication Systems and Networks | [SCR](https://github.com/MrNameless10/SCR) | ![Networks](https://img.shields.io/badge/Computer_Networks-334155?style=flat-square) |
+| Program Calculation | [Calculo-de-Programas](https://github.com/MrNameless10/Calculo-de-Programas) | ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) |
+| Operating Systems | [Sistemas-Operativos](https://github.com/MrNameless10/Sistemas-Operativos) | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111) |
+| Algorithms II | [LA-ll](https://github.com/MrNameless10/LA-ll) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| Object-Oriented Programming | [POO](https://github.com/MrNameless10/POO) · [POO-FM](https://github.com/MrNameless10/POO-FM) · [POO-VINTED](https://github.com/MrNameless10/POO-VINTED) | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| Computational Logic | [Logica-Computacional](https://github.com/MrNameless10/Logica-Computacional) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| Databases | [BD](https://github.com/MrNameless10/BD) | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| Language Processing and Compilers | [PLC](https://github.com/MrNameless10/PLC) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) |
+| Interaction and Concurrency | [Reactive Quantum Systems](https://github.com/MrNameless10/Reactive-Quantum-Systems-IC-UM) | ![Formal Methods](https://img.shields.io/badge/Formal_Methods-6D28D9?style=flat-square) |
+| Computer Science archive | [LCC](https://github.com/MrNameless10/LCC) | ![Archive](https://img.shields.io/badge/Course_Archive-475569?style=flat-square) |
 
-- **Research and Development Engineer** at [DTx - Digital Transformation CoLAB](https://dtxcolab.pt/)
-  - Part of the multidisciplinary team on the "Aero.Next Portugal" project.
-  - Developing web and desktop applications, managing databases, and integrating digital transformations within the aeronautical sector.
+</details>
 
-## 🔭 Past Experiences
+<details>
+<summary><strong>Beyond code</strong></summary>
 
-- **Director of the Development Department** at [NECC (Núcleo de Estudantes de Ciências da Computação)](https://github.com/NECC) - Led initiatives to bridge academia and industry, enhancing the coding skills and market readiness of CS students.
-- **Mentor** at [CoderDojo Braga](https://github.com/coderdojobraga) - Teaching programming to children and teenagers, making technology accessible and fun.
+<br>
 
-## 🌐 Web3 and Cryptocurrency
+- Participated in the [International Astronomical Search Collaboration](http://iasc.cosmosearch.org/) and contributed to Main Belt asteroid observations.
+- Drummer and recording musician, including work with [GASPEA](https://linktr.ee/gaspea).
+- Co-founded **Em Busca de Sorrisos**, a volunteer initiative focused on reducing loneliness among older people.
 
-- **Hobbyist and Developer** - Diving deep into the technical aspects of Web3 and blockchain technology.
-- **Building on Solana** - Actively developing projects and exploring decentralized applications on the Solana blockchain as a personal interest.
-
-## 🌌 Astronomy and Science
-
-- Participated in “The International Astronomical Search Collaboration” [(IASC)](http://iasc.cosmosearch.org/) with NASA, discovering new Main Belt asteroids.
-
-## 🥁 Music
-
-- Drummer for ["GASPEA"](https://linktr.ee/gaspea) - Recorded our first single as part of the Paredes de Coura program.
-- Former member of "The Scoundrels (Next door)" and ["Divine Roguery"](https://www.instagram.com/divineroguery/?hl=pt).
-
-
-
-## 🎓 Academics
-I really recommend to follow [@quantik-git](https://github.com/quantik-git), [@Carricossauro](https://github.com/Carricossauro), [@TomasCampinho](https://github.com/TomasCampinho), [@IvoLims](https://github.com/IvoLims), [@inespresa](https://github.com/inespresa), [@RisingFisan](https://github.com/RisingFisan), [@nelsonmestevao](https://github.com//nelsonmestevao), [@feliciofilipe](https://github.com/feliciofilipe), [@laraujo7](https://github.com/laraujo7) on github
-
-
-|   1<sup>st</sup> year - 1<sup>st</sup> semester   |Language||| Partners |
-| :---         | :---:         |     :---:      |          :---: |          :---: |
-| Programação Funcional| hs         |[Exercises](https://github.com/MrNameless10/Programacao-Funcional)| - | - |   
-
-
-|   1<sup>st</sup> year - 2<sup>st</sup> semester   |Language||| Partners |
-| :---         | :---:         |     :---:      |          :---: |          :---: |
-| Programação Imperativa| C         |Exercises| - | - |   
-| Laboratórios de Algoritmia I| C         |-| [Project](https://github.com/MrNameless10/LA1-PL2-G07) |   [@TomasCampinho](https://github.com/TomasCampinho), [@pedro74gomes](https://github.com/pedro74gomes)            |
-
-
-|   2<sup>st</sup> year - 1<sup>st</sup> semester   |Language||| Partners |
-| :---         | :---:         |     :---:      |          :---: |          :---: |
-| Sistemas de Comunicações e Redes| -         |  -  | [Project](https://github.com/MrNameless10/SCR) |   [@TomasCampinho](https://github.com/TomasCampinho), [@FrancesinhaMan](https://github.com/FrancesinhaMan)            |
-
-
-|   2<sup>st</sup> year - 2<sup>st</sup> semester   |Language||| Partners |
-| :---         | :---:         |     :---:      |          :---: |          :---: |
-| Calculo de Programas| hs         |  Exercises  | [Project](https://github.com/MrNameless10/Calculo-de-Programas) |   [@Carricossauro](https://github.com/Carricossauro)            |
-| Sistemas Operativos | C         |  Exercises  | [Project](https://github.com/MrNameless10/Projecto-SO) |   [@quantik-git](https://github.com/quantik-git), [@TomasCampinho](https://github.com/TomasCampinho)           |
-| Laboratórios de Algoritmia II | Python         |  [Exercises](https://github.com/MrNameless10/LA-II)  | - |   [@HugoRochartk](https://github.com/HugoRochartk)           |
-| Programação Orientada a Objetos | java         |  Exercises  | [Project](https://github.com/MrNameless10/POO-FM) |   [@Carricossauro](https://github.com/Carricossauro), [@IvoLims](https://github.com/IvoLims)           |
-
-
-|   3<sup>st</sup> year - 1<sup>st</sup> semester   |Language||| Partners |
-| :---         | :---:         |     :---:      |          :---: |          :---: |
-| Lógica Computacional| Python         |  -  | [Project](https://github.com/MrNameless10/LC) |   [@TomasCampinho](https://github.com/TomasCampinho)   |
-| Base De Dados| SQL         |  -  | [Project](https://github.com/MrNameless10/BD) |   [@SimaoQuintela](https://github.com/SimaoQuintela), [@HugoRochartk](https://github.com/HugoRochartk)   |
-| Processamento de Linguangens e Compiladores | Python         |  Exercises  | [Project](https://github.com/MrNameless10/POO-FM) |   [@TomasCampinho](https://github.com/TomasCampinho)            |
-
-|   3<sup>st</sup> year - 1<sup>st</sup> semester   |Language||| Partners |
-| :---         | :---:         |     :---:      |          :---: |          :---: |
-| Interacção e Concorrência | Python         |  -  | [Project](https://github.com/MrNameless10/Reactive-Quantum-Systems-IC-UM) |  -  |
-| Computação Gráfica | C++         |  -  | [Project](https://github.com/quantik-git/Projecto-CG) |  [@quantik-git](https://github.com/quantik-git), [@SimaoQuintela](https://github.com/SimaoQuintela), [@pedromiguelf2001](https://github.com/pedromiguelf2001)  |
-| NECChangeSolver | Python/Next       |  -  | [Project](https://github.com/SimaoQuintela/NECChange-Solver) |   [@SimaoQuintela](https://github.com/SimaoQuintela), [@HugoRochartk](https://github.com/HugoRochartk)  |
-
-
-
-
-
-
-<!--
-# :octocat: Code Projects
-  * [My WebSite](https://miguelfreitas.online/ "Miguel Freitas Website") - Start learning HTML & CSS
-  * [CoderDojo](https://github.com/MrNameless10/CoderDojo-Projects) - Project ideas to teach kids to code in python
-  * [Hackathon](https://github.com/MrNameless10/hackathon-sei22) - Partners: 💕: [@quantik-git](https://github.com/quantik-git), [@Carricossauro](https://github.com/Carricossauro), [@inespresa](https://github.com/inespresa), [@SimaoQuintela](https://github.com/SimaoQuintela).
-  * [(Client)Tiago Paiva](https://github.com/MrNameless10/ChamadasAleatoriasBot-1) - Tickets for Calls 
--->
-
-# My programming skills 💻
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/sublime_text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important)
-![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white)
-![](	https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-
-<p align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=mrnameless10&count_private=true&theme=dark&show_icons=true"> <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrNameless10&langs_count=5&theme=dark&layout=compact">
-</p>
-<!--
-## My other projects 
-* Music Projects
-  * GASPEA - [Ser Quem Sou](https://www.youtube.com/watch?v=kGMe_rXcDOU&ab_channel=GASPEA) [](https://img.shields.io/youtube/views/kGMe_rXcDOU?style=social)
-  * The Scoundrels (Next Door)
-  * Divine Roguery
-* Volunteering
-  * [Em Busca de Sorrisos](https://www.facebook.com/embuscadesorrisosesct/)
-  -->
-
-
-## How to reach me 📫
-## 🌐 Find Me
-
-[![LinkedIn](https://img.shields.io/badge/-miguelangelofreitass-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/miguelangelofreitass/)
-[![Instagram](https://img.shields.io/badge/@mike.storykeeper-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mike.storykeeper)
-[![Email](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:miguel.angelo.freitas@outlook.pt)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](miguelangelofreitas#0)
-[![Twitter](https://img.shields.io/badge/@MikeFreitass-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/0xMrNameless)
-[![Spotify badge](https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/artist/18k0hzBIhsXeUakWMd91Lh?si=k6ujbbN7RXCjmkMfC2UqCA)
-
-<!--
-[![Website badge](https://img.shields.io/badge/https://miguelfreitas.online-0A0A0A?style=for-the-badge&logo=miguelangelofreitass&logoColor=white)](https://miguelfreitas.online/)
--->
-
-
-```diff
-@@ "It's all talk until the code runs" - Ward Cunningham @@
-```
-[](https://img.shields.io/github/followers/MrNameless10?style=social)
-
+</details>

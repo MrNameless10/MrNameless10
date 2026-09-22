@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660" role="img">
+  <defs>
+    <clipPath id="left"><rect x="0" y="-18" width="396" height="150"/></clipPath>
+    <clipPath id="right"><rect x="0" y="-18" width="396" height="150"/></clipPath>
+    <linearGradient id="projectAccent" x1="0" x2="1"><stop stop-color="#9945ff"/><stop offset="1" stop-color="#14f195"/></linearGradient>
+  </defs>
+  <rect width="900" height="660" fill="#0d1117"/>
+  <text x="34" y="34" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" letter-spacing="1.4">SELECTED WORK / 08</text>
+  <rect x="34" y="47" width="832" height="2" fill="url(#projectAccent)"/>
+  <line x1="450" y1="66" x2="450" y2="620" stroke="#161b22"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+    <g transform="translate(34 66)" clip-path="url(#left)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">01</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">HANDHELD CONSOLE</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">PSG1</text>
+      <circle cx="338" cy="8" r="3" fill="#14f195"/>
+      <text x="347" y="12" fill="#14f195" font-size="9">SHIPPING</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">Built from the ground up by an in-house team</tspan><tspan x="54" dy="17">across hardware, Android, gaming and Solana.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">Android / Kotlin / C++ / Solana</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g>
+    <g transform="translate(484 66)" clip-path="url(#right)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">02</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">VERTICAL SAAS</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">PAWOS</text>
+      <circle cx="338" cy="8" r="3" fill="#14f195"/>
+      <text x="347" y="12" fill="#14f195" font-size="9">ACTIVE</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">Operations software for dog schools, from</tspan><tspan x="54" dy="17">scheduling to the day-to-day business workflow.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">TypeScript / Next.js / PostgreSQL</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g>
+    <g transform="translate(34 208)" clip-path="url(#left)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">03</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">NUTRITION PRODUCT</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">NauTritiva</text>
+      <circle cx="338" cy="8" r="3" fill="#a371f7"/>
+      <text x="347" y="12" fill="#a371f7" font-size="9">BUILDING</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">Nutrition and grocery intelligence shaped into a</tspan><tspan x="54" dy="17">practical product experience.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">TypeScript / Data / APIs</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g>
+    <g transform="translate(484 208)" clip-path="url(#right)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">04</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">COACHING PLATFORM</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">AIO Coach</text>
+      <circle cx="338" cy="8" r="3" fill="#14f195"/>
+      <text x="347" y="12" fill="#14f195" font-size="9">ACTIVE</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">A focused product for coaching workflows, clients</tspan><tspan x="54" dy="17">and progress management.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">TypeScript / Next.js / Product</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g>
+    <g transform="translate(34 350)" clip-path="url(#left)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">05</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">NATIVE MACOS</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">PrivateMic</text>
+      <circle cx="338" cy="8" r="3" fill="#14f195"/>
+      <text x="347" y="12" fill="#14f195" font-size="9">PUBLIC</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">A private, offline microphone mute utility built</tspan><tspan x="54" dy="17">for the macOS menu bar.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">Swift / AppKit / macOS</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g>
+    <g transform="translate(484 350)" clip-path="url(#right)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">06</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">HOSPITALITY SYSTEM</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">Restaurante Oliveiras</text>
+      <circle cx="338" cy="8" r="3" fill="#14f195"/>
+      <text x="347" y="12" fill="#14f195" font-size="9">LIVE</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">A real-world digital product for restaurant</tspan><tspan x="54" dy="17">operations and customer experience.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">TypeScript / Next.js / Integrations</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g>
+    <g transform="translate(34 492)" clip-path="url(#left)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">07</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">STUDENT PLATFORM</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">NECChange</text>
+      <circle cx="338" cy="8" r="3" fill="#14f195"/>
+      <text x="347" y="12" fill="#14f195" font-size="9">OPEN SOURCE</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">Activities and class-shift coordination for</tspan><tspan x="54" dy="17">Computer Science students.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">JavaScript / Community / Web</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g>
+    <g transform="translate(484 492)" clip-path="url(#right)">
+      <text x="0" y="23" fill="#30363d" font-size="28" font-weight="700">08</text>
+      <text x="54" y="12" fill="#6e7681" font-size="9" letter-spacing="1.1">RESEARCH PRODUCT</text>
+      <text x="54" y="38" fill="#f0f6fc" font-size="19" font-weight="650">Publed</text>
+      <circle cx="338" cy="8" r="3" fill="#a371f7"/>
+      <text x="347" y="12" fill="#a371f7" font-size="9">ARCHIVE</text>
+      <text x="54" y="65" fill="#8b949e" font-size="11"><tspan x="54" dy="0">Product work exploring more open and accessible</tspan><tspan x="54" dy="17">scientific publishing.</tspan></text>
+      <text x="54" y="109" fill="#58a6ff" font-size="10">TypeScript / Research / Web3</text>
+      <line x1="0" y1="128" x2="394" y2="128" stroke="#21262d"/>
+    </g></g>
+</svg>

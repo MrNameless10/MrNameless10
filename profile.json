@@ -1,0 +1,73 @@
+{
+  "username": "MrNameless10",
+  "name": "Miguel Ângelo Freitas",
+  "location": "Portugal",
+  "identity": "Computer Science student, systems engineer and product builder",
+  "focus": ["systems", "hardware", "Android", "Web3", "product engineering"],
+  "projects": [
+    {
+      "name": "PSG1",
+      "kind": "HANDHELD CONSOLE",
+      "description": "Built from the ground up by an in-house team across hardware, Android, gaming and Solana.",
+      "stack": "Android / Kotlin / C++ / Solana",
+      "status": "SHIPPING",
+      "url": "https://www.playsolana.com/products"
+    },
+    {
+      "name": "PAWOS",
+      "kind": "VERTICAL SAAS",
+      "description": "Operations software for dog schools, from scheduling to the day-to-day business workflow.",
+      "stack": "TypeScript / Next.js / PostgreSQL",
+      "status": "ACTIVE",
+      "url": "https://dogschoolbraga.vercel.app"
+    },
+    {
+      "name": "NauTritiva",
+      "kind": "NUTRITION PRODUCT",
+      "description": "Nutrition and grocery intelligence shaped into a practical product experience.",
+      "stack": "TypeScript / Data / APIs",
+      "status": "BUILDING",
+      "url": "https://nautritiva.vercel.app"
+    },
+    {
+      "name": "AIO Coach",
+      "kind": "COACHING PLATFORM",
+      "description": "A focused product for coaching workflows, clients and progress management.",
+      "stack": "TypeScript / Next.js / Product",
+      "status": "ACTIVE",
+      "url": "https://aiocoach.vercel.app"
+    },
+    {
+      "name": "PrivateMic",
+      "kind": "NATIVE MACOS",
+      "description": "A private, offline microphone mute utility built for the macOS menu bar.",
+      "stack": "Swift / AppKit / macOS",
+      "status": "PUBLIC",
+      "url": "https://github.com/MrNameless10/NoMic"
+    },
+    {
+      "name": "Restaurante Oliveiras",
+      "kind": "HOSPITALITY SYSTEM",
+      "description": "A real-world digital product for restaurant operations and customer experience.",
+      "stack": "TypeScript / Next.js / Integrations",
+      "status": "LIVE",
+      "url": "https://restauranteoliveiras.pt"
+    },
+    {
+      "name": "NECChange",
+      "kind": "STUDENT PLATFORM",
+      "description": "Activities and class-shift coordination for Computer Science students.",
+      "stack": "JavaScript / Community / Web",
+      "status": "OPEN SOURCE",
+      "url": "https://github.com/NECC/NECChange"
+    },
+    {
+      "name": "Publed",
+      "kind": "RESEARCH PRODUCT",
+      "description": "Product work exploring more open and accessible scientific publishing.",
+      "stack": "TypeScript / Research / Web3",
+      "status": "ARCHIVE",
+      "url": "https://github.com/publed/publed-mvp"
+    }
+  ]
+}
